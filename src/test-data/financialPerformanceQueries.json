@@ -1,0 +1,31 @@
+
+{
+  "questions": [
+    {
+      "id": "FP_001",
+      "query": "What was Winchester's EBITDA in June 2025?",
+      "expectedValues": [
+        "$596,628.95"
+      ],
+      "maxResponseTimeMs": 25000
+    },
+    {
+      "id": "FP_002",
+      "query": "What is the Total company - Gross margin for June?",
+      "expectedValues": [
+        "$192,194,636.67"
+      ],
+      "maxResponseTimeMs": 25000
+    },
+    {
+      "id": "FP_003",
+      "query": "Who are the top 3 contributors in June 2025 by Plant",
+      "expectedValues": [
+        "Moorefield",
+        "Fayetteville",
+        "Kansas City Refining"
+      ],
+      "maxResponseTimeMs": 25000
+    }
+  ]
+}
